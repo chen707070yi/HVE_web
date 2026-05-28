@@ -1,0 +1,29 @@
+# 忽略所有文件和文件夹
+/*
+
+# 但保留源代码相关文件（.cs, .csproj, .sln, .config 等）
+!/*.sln
+!/*.csproj
+!/*.config
+!/*.json
+!/*.razor
+!/*.cs
+!/*.cshtml
+!/*.css
+!/*.js
+
+# 递归保留所有 .cs 文件（如果源码在子文件夹中）
+!/**/*.cs
+!/**/*.csproj
+!/**/*.razor
+!/**/*.cshtml
+
+# 保留 publish 文件夹及其所有内容
+!/publish/
+/publish/logs/   # 如果 publish 下有日志，可以单独忽略（可选）
+
+# 保留 .gitignore 本身
+!.gitignore
+
+# 保留 README 等文档（如果有）
+!README.md
