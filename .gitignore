@@ -27,3 +27,4 @@
 
 # 保留 README 等文档（如果有）
 !README.md
+!/*.ps1
